@@ -1,0 +1,13 @@
+Food Festival 2026
+
+Stall 1: Pizza Corner
+Food: Cheese Pizza
+Price: Rs. 120
+
+Stall 2: Burger Hub
+Food: Veg Burger
+Price: Rs. 80
+
+Stall 3: Sweet Treats
+Food: Chocolate Brownie
+Price: Rs. 60
