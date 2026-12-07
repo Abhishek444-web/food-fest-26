@@ -11,3 +11,7 @@ Price: Rs. 80
 Stall 3: Sweet Treats
 Food: Chocolate Brownie
 Price: Rs. 60
+
+Stall 4: South Indian Corner
+Food: Masala Dosa
+Price: Rs. 90
